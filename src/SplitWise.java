@@ -4,5 +4,9 @@ public class SplitWise {
         System.out.println("Track shared expenses with friends.");
         System.out.println();
         System.out.println("Read. More features coming in the next lessons.");
+        double totalAmount=500.0;
+        int numfriends=3;
+        System.out.println(totalAmount);
+        System.out.println(numfriends);
     }
 }
