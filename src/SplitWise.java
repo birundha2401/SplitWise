@@ -10,5 +10,7 @@ public class SplitWise {
         System.out.println(payerName);
         System.out.println(totalAmount);
         System.out.println(numfriends);
+        Double perPersonShare=totalAmount/numfriends;
+        System.out.println(perPersonShare);
     }
 }
