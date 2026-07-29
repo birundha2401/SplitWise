@@ -67,6 +67,12 @@ public class SplitWise {
         }
 
     }
+    public static void addFriend(Scanner input,ArrayList<String>friends){
+        System.out.println("Enter frienf name:");
+        String friendName = input.nextLine();
+        friends.add(friendName);
+        System.out.println(friendName + " added successfully.");
+    }
 }
 
 
