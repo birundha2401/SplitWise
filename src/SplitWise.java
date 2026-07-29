@@ -7,10 +7,13 @@ public class SplitWise {
         String payerName="Riya";
         double totalAmount=500.0;
         int numfriends=3;
-        System.out.println(payerName);
-        System.out.println(totalAmount);
-        System.out.println(numfriends);
-        Double perPersonShare=totalAmount/numfriends;
-        System.out.println(perPersonShare);
+        double perPersonShare=totalAmount/numfriends;
+        String expenseLine=payerName + " paid₹" + totalAmount;
+        String shareLine="Each person pays:" +perPersonShare;
+        System.out.println(expenseLine);
+        System.out.println(shareLine);
+
+
+
     }
 }
